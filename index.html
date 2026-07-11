@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Infographic Nghị định 206/2026/NĐ-CP</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Times New Roman',serif;background:#e8edf5;color:#1a2740;}
+.page{max-width:1260px;margin:0 auto;background:#fff;}
+
+/* ===== HEADER ===== */
+.header{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;
+  background:linear-gradient(135deg,#1a3a6b 0%,#0f2647 100%);color:#fff;padding:16px 22px;
+  border-bottom:5px solid #c5a028;}
+.hdr-emblem{width:60px;height:60px;border-radius:50%;background:#c5a028;display:flex;align-items:center;
+  justify-content:center;font-size:28px;border:3px solid #ffe08a;}
+.hdr-title{font-size:20px;font-weight:700;letter-spacing:.3px;line-height:1.3;}
+.hdr-sub{font-size:12.5px;color:#dfe8fa;margin-top:5px;line-height:1.5;}
+.hdr-pills{display:flex;flex-direction:column;gap:6px;align-items:flex-end;}
+.hdr-pill{background:rgba(197,160,40,.92);color:#1a3a6b;font-size:11.5px;font-weight:700;
+  padding:5px 12px;border-radius:14px;white-space:nowrap;}
+
+/* ===== BODY GRID ===== */
+.body{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;padding:14px;align-items:start;
+  background:#eef2f9;}
+.col{display:flex;flex-direction:column;gap:9px;}
+@media(max-width:1000px){.body{grid-template-columns:1fr 1fr;}}
+@media(max-width:620px){.body{grid-template-columns:1fr;} .header{grid-template-columns:50px 1fr;}
+  .hdr-pills{display:none;} .hdr-emblem{width:44px;height:44px;font-size:20px;}}
+
+/* ===== SECTION HEADER ===== */
+.sh{display:flex;align-items:center;gap:7px;background:#1a3a6b;color:#fff;padding:7px 10px;
+  border-radius:6px 6px 0 0;font-weight:700;font-size:12.5px;border-left:5px solid #c5a028;}
+.sh.g{background:#1e5c34;border-left-color:#7bc47f;}
+.sh.r{background:#7a1f1f;border-left-color:#e0a3a3;}
+.sh.gold{background:#6b4e10;border-left-color:#ffe08a;}
+.sh-icon{font-size:14px;}
+.sh-text{flex:1;line-height:1.3;}
+.sh-art{background:rgba(255,255,255,.18);font-size:9.5px;font-weight:700;padding:2px 7px;
+  border-radius:10px;white-space:nowrap;}
+
+/* Block wrapper directly under a header, gives cohesive card look */
+.blk{background:#f7f9fd;border:1px solid #d7e2f2;border-top:none;border-radius:0 0 6px 6px;
+  padding:8px 10px;margin-top:-9px;}
+
+/* ===== LISTS ===== */
+.rl{display:flex;flex-direction:column;gap:5px;}
+.ri{display:flex;gap:6px;background:#f7f9fd;border:1px solid #dce6f4;border-radius:5px;
+  padding:6px 8px;font-size:11.3px;line-height:1.45;}
+.ri-icon{flex-shrink:0;font-size:12px;}
+.ri-text strong{color:#1a3a6b;}
+.ri.g{background:#f1f8f2;border-color:#bfe0c4;}
+.ri.g .ri-text strong{color:#1e5c34;}
+.ri.r{background:#fbf0f0;border-color:#e6bcbc;}
+.ri.r .ri-text strong{color:#7a1f1f;}
+.ri.b{background:#eef4fc;border-color:#bcd4ee;}
+
+/* ===== TABLE ===== */
+.gt{width:100%;border-collapse:collapse;font-size:10.8px;margin:2px 0;}
+.gt th{background:#1a3a6b;color:#fff;padding:5px 6px;font-size:10px;font-weight:700;text-align:center;}
+.gt td{border:1px solid #d3dfef;padding:5px 6px;line-height:1.4;vertical-align:middle;}
+.gt tr:nth-child(even) td{background:#eef3fa;}
+.gt.g th{background:#1e5c34;}
+.gt.r th{background:#7a1f1f;}
+
+/* ===== STAT ROW ===== */
+.stat-row{display:flex;gap:6px;flex-wrap:wrap;}
+.sb{flex:1;min-width:70px;background:#eef3fb;border:1px solid #c8d8ee;border-radius:6px;
+  padding:6px 4px;text-align:center;}
+.sb-num{font-size:15px;font-weight:700;color:#1a3a6b;}
+.sb-unit{font-size:9px;color:#4a638a;}
+.sb-desc{font-size:9px;color:#5a708f;margin-top:1px;}
+.sb.gold{background:#fbf4e0;border-color:#e8d38f;}
+.sb.gold .sb-num{color:#8a6d10;}
+.sb.g{background:#eef8ef;border-color:#b9dcc0;}
+.sb.g .sb-num{color:#1e5c34;}
+
+/* ===== GRID / PG ===== */
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+.pi{background:#f7f9fd;border:1px solid #dce6f4;border-radius:5px;padding:5px 6px;font-size:10.3px;
+  display:flex;gap:5px;line-height:1.35;}
+.pi-num{flex-shrink:0;width:16px;height:16px;background:#1a3a6b;color:#fff;border-radius:50%;
+  font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+
+/* ===== FLOW ===== */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:3px;}
+.fs{background:#1a3a6b;color:#fff;border-radius:6px;padding:5px 7px;font-size:10px;flex:1;
+  min-width:70px;text-align:center;}
+.fs-num{font-weight:700;color:#ffe08a;font-size:10.5px;}
+.fs-title{font-weight:700;margin-top:1px;}
+.fs-desc{font-size:9px;color:#dbe6f8;margin-top:1px;}
+.fa{color:#c5a028;font-weight:700;font-size:14px;}
+
+/* ===== NOTE ===== */
+.note{background:#eef3fb;border-left:4px solid #1a3a6b;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+.note-r{background:#fbf0f0;border-left:4px solid #a02121;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+.note-g{background:#eef8ef;border-left:4px solid #1e5c34;padding:6px 8px;font-size:10.5px;
+  border-radius:0 5px 5px 0;line-height:1.4;}
+
+/* ===== TRANSITION LIST ===== */
+.tr-list{display:flex;flex-direction:column;gap:4px;}
+.tr-item{display:flex;gap:6px;font-size:10.5px;background:#f7f9fd;border:1px dashed #c8d8ee;
+  border-radius:5px;padding:5px 7px;line-height:1.4;}
+.tr-icon{flex-shrink:0;}
+
+/* ===== FOOTER ===== */
+.footer{display:flex;justify-content:space-between;align-items:center;background:#1a3a6b;color:#dfe8fa;
+  padding:10px 20px;font-size:10.5px;border-top:4px solid #c5a028;}
+
+/* ===== ZOOM MODAL ===== */
+.zoomable{cursor:zoom-in;position:relative;transition:outline .15s;}
+.zoomable:hover{outline:2px dashed rgba(197,160,40,.85);outline-offset:3px;}
+.zoomable:hover::after{content:'🔍 Click để phóng to';position:absolute;top:3px;right:5px;
+  background:rgba(26,58,107,.9);color:#ffe08a;font-size:9.5px;font-weight:700;
+  font-family:'Times New Roman',serif;padding:2px 8px;border-radius:10px;pointer-events:none;
+  white-space:nowrap;z-index:10;}
+#zx-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9990;backdrop-filter:blur(3px);}
+#zx-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9995;background:#fff;
+  border-radius:14px;box-shadow:0 8px 48px rgba(0,0,0,.45);width:auto;max-width:min(96vw,1100px);
+  max-height:90vh;box-sizing:border-box;display:none;flex-direction:column;}
+@media(max-width:768px){#zx-modal{position:fixed!important;width:96vw!important;max-width:96vw!important;
+  max-height:88vh!important;border-radius:12px!important;top:50%!important;left:50%!important;
+  bottom:auto!important;transform:translate(-50%,-50%)!important;}}
+#zx-titlebar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 10px;
+  border-bottom:2px solid #e8eef8;flex-shrink:0;}
+#zx-title{font-family:'Times New Roman',serif;font-size:14px;font-weight:700;color:#1a3a6b;flex:1;margin-right:12px;}
+#zx-close{cursor:pointer;width:28px;height:28px;border-radius:50%;background:#f0f4fb;border:none;
+  font-size:15px;line-height:28px;text-align:center;flex-shrink:0;}
+#zx-scroll{overflow:auto;-webkit-overflow-scrolling:touch;padding:16px;flex:1;min-width:0;}
+#zx-inner{display:inline-block;min-width:100%;box-sizing:border-box;font-family:'Times New Roman',serif;}
+@media(max-width:768px){#zx-inner{min-width:unset;width:100%;display:block;}}
+#zx-inner table{width:100%;min-width:max-content;border-collapse:collapse;font-size:13px;}
+#zx-inner table th{padding:7px 10px;font-size:11.5px;font-weight:700;color:#fff;text-align:center;}
+#zx-inner table td{border:1px solid #c8d8e8;padding:7px 10px;vertical-align:middle;line-height:1.5;font-size:12.5px;}
+#zx-inner table tr:nth-child(even) td{background:#f4f7fb;}
+#zx-inner .ri,#zx-inner .pi,#zx-inner .tr-item{font-size:13px;}
+#zx-inner .sh{font-size:14px;padding:9px 12px;}
+#zx-inner .sb-num{font-size:19px;}
+#zx-inner .sb-unit,#zx-inner .sb-desc{font-size:11px;}
+#zx-zoombar{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;
+  border-top:1px solid #e8eef8;flex-shrink:0;background:#fafbfe;}
+.zxb{cursor:pointer;padding:4px 14px;border-radius:16px;border:1px solid #9ab8d8;background:#f0f5fb;
+  font-family:'Times New Roman',serif;font-size:13px;color:#1a3a6b;font-weight:700;}
+#zx-scale{font-family:'Times New Roman',serif;font-size:12px;color:#6a8aaa;min-width:44px;text-align:center;}
+#zx-hint{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(26,58,107,.9);
+  color:#fff;font-family:'Times New Roman',serif;font-size:12px;padding:6px 16px;border-radius:20px;
+  z-index:9989;pointer-events:none;transition:opacity .5s;white-space:nowrap;}
+#zx-hint.hidden{opacity:0;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="hdr-emblem">💰</div>
+    <div class="hdr-main">
+      <div class="hdr-title">NGHỊ ĐỊNH SỐ 206/2026/NĐ-CP<br>Quy định chi tiết về quản lý chi phí đầu tư xây dựng</div>
+      <div class="hdr-sub">Chính phủ ban hành · Hà Nội, 15/6/2026 · KT.TTg – Phó Thủ tướng Phạm Gia Túc ký · Thay thế NĐ 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng</div>
+    </div>
+    <div class="hdr-pills">
+      <div class="hdr-pill">📌 8 Chương · 38 Điều · Không phụ lục</div>
+      <div class="hdr-pill">⏱ Hiệu lực từ 01/7/2026</div>
+    </div>
+  </div>
+
+  <!-- BODY 4 CỘT -->
+  <div class="body">
+    <!-- ============ CỘT 1 — CHƯƠNG I + II ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">📖</span><span class="sh-text">CHƯƠNG I. QUY ĐỊNH CHUNG</span><span class="sh-art">Đ.1–3</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.1 Phạm vi (2K):</strong> quy định chi tiết Đ.74 & K7 Đ.76 Luật XD 135/2025: sơ bộ TMĐT, TMĐT, dự toán XD, giá gói thầu XD, chi phí QLDA, chi phí tư vấn XD, chi phí khác, hệ thống công cụ định mức-giá-chỉ số giá XD; quyền-trách nhiệm chủ thể; QLNN về chi phí ĐTXD.</div></div>
+        <div class="note-r">⚠️ <strong>Không điều chỉnh:</strong> giá hợp đồng XD; thanh toán-quyết toán HĐ XD; thanh toán-quyết toán vốn đầu tư XD (theo NĐ khác).</div>
+        <div class="ri"><div class="ri-text"><strong>Đ.2 Đối tượng áp dụng (2K):</strong> dự án đầu tư công · dự án PPP · dự án dùng chi thường xuyên NSNN, vốn NSNN khác ngoài phạm vi luật đầu tư công. Dự án khác (vốn tư nhân…) <strong>tham khảo áp dụng</strong>, tự chịu trách nhiệm quyết định.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.3 Nguyên tắc QL chi phí (7K):</strong> theo K1 Đ73 Luật XD; xác định cho dự án-CT-gói thầu, đồng bộ với thiết kế/QCVN/TCVN/chỉ dẫn KT/công nghệ; dự án thành phần/thành phần độc lập tính riêng như dự án; CT quốc phòng-an ninh: thẩm định TMĐT/dự toán theo Bộ QP/CA; PPP theo NĐ này + luật PPP, dự phòng ghi trong hồ sơ mời thầu/HĐ; hệ thống giá-định mức-chỉ số giá do CQNN ban hành, cập nhật CSDL QG; phân cấp-phân quyền, người QĐ đầu tư kiểm tra CĐT.</div></div>
+      </div>
+
+      <div class="sh g"><span class="sh-icon">💵</span><span class="sh-text">CHƯƠNG II. SƠ BỘ TỔNG MỨC ĐẦU TƯ & TỔNG MỨC ĐẦU TƯ</span><span class="sh-art">Đ.4–11</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.4 Sơ bộ TMĐT (5K):</strong> gồm 7 khoản mục (bồi thường-hỗ trợ-TĐC, XD, thiết bị, QLDA, tư vấn XD, khác, dự phòng); dự tính theo suất vốn đầu tư/suất chi phí/giá nhóm công tác hoặc dữ liệu CT tương tự trong nước; CT quy mô lớn-công nghệ mới chưa phổ biến → được dùng giá/định mức <strong>nước ngoài</strong>; dự án chia thành phần: sơ bộ TMĐT = tổng các dự án thành phần; thẩm định-phê duyệt <strong>đồng thời</strong> với chủ trương đầu tư.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.5 Nội dung TMĐT — 7 khoản mục:</strong></div></div>
+        <div class="pg">
+          <div class="pi"><span class="pi-num">a</span><div class="pi-text">Bồi thường, hỗ trợ, TĐC: đất-nhà-tài sản, hỗ trợ, chi phí thuê đất, chuyển đổi rừng, di dời hạ tầng KT…</div></div>
+          <div class="pi"><span class="pi-num">b</span><div class="pi-text">Xây dựng: CT chính + CT tạm/phụ trợ thi công + phá dỡ (ngoài GPMB).</div></div>
+          <div class="pi"><span class="pi-num">c</span><div class="pi-text">Thiết bị: mua sắm, bản quyền, đào tạo-chuyển giao CN, gia công-chế tạo, lắp đặt-thí nghiệm-chạy thử, vận chuyển-bảo hiểm-thuế.</div></div>
+          <div class="pi"><span class="pi-num">d</span><div class="pi-text">Quản lý dự án (Đ.25).</div></div>
+          <div class="pi"><span class="pi-num">đ</span><div class="pi-text">Tư vấn xây dựng (Đ.26).</div></div>
+          <div class="pi"><span class="pi-num">e</span><div class="pi-text">Chi phí khác: các khoản cần thiết ngoài a-đ.</div></div>
+          <div class="pi"><span class="pi-num">g</span><div class="pi-text">Dự phòng: (1) khối lượng-công việc phát sinh + (2) yếu tố trượt giá.</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.6 Xác định TMĐT (5K):</strong> tổng hợp theo từng CT/HMCT, phù hợp loại thiết kế (cơ sở/FEED/KT thuật/BCKTKT). Nguồn xác định giá (K5 — 4 bước ưu tiên): (1) giá XD & định mức trong nước theo Đ.19,22; (2) nếu thiếu → dữ liệu CT/dự án tương tự trong/ngoài nước; (3) dữ liệu nước ngoài dựa trên định mức ngoại + giá yếu tố chi phí; (4) dự án đầu tư công còn được áp dụng hệ thống định mức NN ban hành, vận dụng-điều chỉnh nếu chưa phù hợp.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.7 Thẩm định TMĐT (8K):</strong> là 1 nội dung thẩm định BCNCKT/BCKTKT. Nội dung thẩm định của <em>CQ chủ trì thuộc người QĐ đầu tư</em> (4 điểm): đầy đủ-hợp lệ hồ sơ; kiểm tra kết quả hoàn thiện & giải trình CĐT; sự phù hợp so với sơ bộ TMĐT; yêu cầu hoàn thiện. Khi CĐT là CQ trực thuộc tự thẩm định (4 điểm): đầy đủ hồ sơ+thẩm tra; khối lượng-chủng loại thiết bị so thiết kế; xác định giá trị phù hợp sơ bộ TMĐT-thiết kế-giá thị trường; phân tích nguyên nhân tăng/giảm. Nội dung của CQ chuyên môn XD/Hội đồng thẩm định (3 điểm): hồ sơ & căn cứ pháp lý; đầy đủ khoản mục & phương pháp xác định; yêu cầu hoàn thiện. Phí theo quy định Bộ Tài chính; chi phí Hội đồng theo NĐ về dự án quan trọng QG.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.8 Thẩm tra TMĐT (2K):</strong> do tư vấn có năng lực thực hiện trước thẩm định, gồm: kiểm tra danh mục khoản mục phù hợp pháp luật-quy mô-mục tiêu; kiểm tra sự phù hợp xác định khoản mục với loại thiết kế; kiểm tra khối lượng chủ yếu & việc dùng công cụ giá (K5 Đ.6); xác định giá trị TMĐT sau thẩm tra + phân tích nguyên nhân tăng/giảm & hiệu quả đầu tư.</div></div>
+        <div class="stat-row">
+          <div class="sb g"><div class="sb-num">Đ.9</div><div class="sb-unit"></div><div class="sb-desc">TMĐT phê duyệt = chi phí <strong>tối đa</strong> để CĐT thực hiện dự án; phê duyệt đồng thời với QĐ đầu tư, cập nhật CSDL QG</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.10 Điều chỉnh TMĐT (4K):</strong> theo điểm b K5 Đ75 Luật XD. Nguyên tắc: <em>dự án chưa triển khai GĐ thực hiện</em> → xác định theo nội dung điều chỉnh & mặt bằng giá mới; <em>đã triển khai</em> → chỉ điều chỉnh phần thay đổi, phần không đổi lấy giá trị dự toán/quyết toán đã duyệt. Dự án thành phần điều chỉnh không vượt TMĐT tổng & không đổi mục tiêu-quy mô → <strong>không cần</strong> điều chỉnh lại BCNCKT; nếu vượt → báo cáo người QĐ đầu tư.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.11 Chi phí chuẩn bị dự án (3K):</strong> chi phí thực hiện công việc ở GĐ chuẩn bị dự án; CQ được giao nhiệm vụ/CĐT tự lập-thẩm định-phê duyệt dự toán; sau đó cập nhật vào TMĐT.</div></div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 2 — CHƯƠNG III ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">📋</span><span class="sh-text">CHƯƠNG III (Mục 1). DỰ TOÁN XD, DỰ TOÁN GÓI THẦU, GIÁ GÓI THẦU</span><span class="sh-art">Đ.12–15</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.12 Xác định dự toán XD công trình (8K):</strong> tính từ khối lượng thiết kế triển khai sau khi dự án duyệt + chỉ dẫn KT + biện pháp thi công; tham khảo giá XD/giá thiết bị/chỉ số giá công bố hoặc giá thị trường/dữ liệu CT tương tự.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Chi phí xây dựng gồm 5 phần:</strong></div></div>
+        <div class="pg">
+          <div class="pi"><span class="pi-num">a</span><div class="pi-text">Trực tiếp: VL+nhân công+máy TC, theo khối lượng & giá XD (Đ.22).</div></div>
+          <div class="pi"><span class="pi-num">b</span><div class="pi-text">Gián tiếp: chi phí chung + việc không xác định được khối lượng — theo % hoặc lập dự toán.</div></div>
+          <div class="pi"><span class="pi-num">c</span><div class="pi-text">Thu nhập chịu thuế tính trước — theo định mức %.</div></div>
+          <div class="pi"><span class="pi-num">d</span><div class="pi-text">Thuế GTGT theo quy định.</div></div>
+          <div class="pi"><span class="pi-num">đ</span><div class="pi-text">Chi phí nhà tạm để ở & điều hành thi công — % hoặc lập dự toán.</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>K3 Chi phí thiết bị:</strong> mua sắm (theo khối lượng-số lượng-chủng loại & giá mua) · gia công-chế tạo (lập dự toán/HĐ/báo giá) · chi phí còn lại (lập dự toán hoặc định mức chi phí). <strong>K7 Dự phòng:</strong> % trên tổng chi phí XD+thiết bị+QLDA+tư vấn+khác; riêng trượt giá tính theo thời gian XD & chỉ số giá.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.13 Dự toán gói thầu (4K):</strong> gồm 1/nhiều công việc: tư vấn, thi công, cung cấp VT-thiết bị, việc liên quan khác. 3 cách xác định: (1) từ sơ bộ TMĐT/TMĐT/dự toán CT đã duyệt; (2) từ thiết kế triển khai sau phê duyệt — theo Đ.12; (3) từ đề cương-nhiệm vụ công việc.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.14 Dự toán công việc XD (2K):</strong> áp dụng khi công việc <strong>chưa có định mức</strong> hoặc hướng dẫn dự toán; xác định theo đề cương-nhiệm vụ, nội dung-phạm vi-tính chất công việc, chi phí thực hiện + thuế-phí.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.15 Giá gói thầu XD (2K):</strong> giá trị gói thầu được duyệt trong KH lựa chọn nhà thầu, làm cơ sở đấu thầu; gồm toàn bộ chi phí cần thiết kể cả dự phòng-phí-lệ phí-thuế; được cập nhật theo pháp luật đấu thầu.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">✅</span><span class="sh-text">CHƯƠNG III (Mục 2). QUẢN LÝ DỰ TOÁN XÂY DỰNG</span><span class="sh-art">Đ.16–18</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.16 Thẩm định, thẩm tra dự toán (11K):</strong> thực hiện cùng thẩm định thiết kế triển khai sau khi dự án duyệt. Nội dung thẩm định của <em>CĐT</em> (K3 — 4 điểm): đầy đủ hồ sơ+kết quả thẩm tra tư vấn; khối lượng-chủng loại-số lượng thiết bị so thiết kế; xác định giá trị phù hợp TMĐT-thiết kế-giá thị trường; phân tích nguyên nhân tăng/giảm. Nội dung thẩm định của <em>CQ chuyên môn XD</em> — với CT thuộc tiểu dự án/hạng mục vốn ĐTC của PPP (K4 — 4 điểm): đầy đủ-hợp lệ hồ sơ & căn cứ pháp lý; phù hợp khoản mục theo Đ.12; phù hợp quy định QL chi phí & đánh giá việc dùng công cụ; yêu cầu hoàn thiện.</div></div>
+        <div class="ri"><div class="ri-text">K5-6: dự toán gói thầu thẩm định như dự toán CT; CĐT thẩm định dự toán công việc XD (Đ.14) & dự toán gói thầu K4 Đ.13 theo đề cương. K8: thẩm tra do CĐT quyết định tùy đặc điểm-tính chất. K10: Bộ XD quy định chi phí thẩm tra/thẩm định; Bộ Tài chính quy định phí thẩm định. K11: dự án dùng thiết kế FEED/KT thuật + đã chọn nhà thầu EPC/EC/EP/thi công → <strong>không phải</strong> thẩm định lại dự toán CT ở bước triển khai.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.17 Phê duyệt dự toán (4K):</strong> thẩm quyền cùng với phê duyệt thiết kế (trừ trường hợp K11 Đ.16); sau phê duyệt CĐT cập nhật CSDL QG; CĐT phê duyệt dự toán gói thầu để thay giá gói thầu trong KH lựa chọn nhà thầu; CĐT phê duyệt dự toán chi phí chuẩn bị thiết kế triển khai & chi phí chung dự án.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.18 Điều chỉnh dự toán (2K):</strong> khi điều chỉnh dự án/TMĐT/thiết kế XD hoặc điều chỉnh cơ cấu khoản mục không đổi mục tiêu-quy mô-không vượt TMĐT. Nguyên tắc: gói thầu <em>trước mở thầu</em> → theo nội dung điều chỉnh & mặt bằng giá mới; gói thầu <em>đã ký HĐ</em> → căn cứ nội dung HĐ + quy định QL chi phí tại thời điểm điều chỉnh, bảo đảm hiệu quả-mục tiêu-tiến độ.</div></div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 3 — CHƯƠNG IV + V ============ -->
+    <div class="col">
+
+      <div class="sh gold"><span class="sh-icon">📐</span><span class="sh-text">CHƯƠNG IV (Mục 1). ĐỊNH MỨC XÂY DỰNG</span><span class="sh-art">Đ.19–21</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.19 Hệ thống định mức XD (6K):</strong></div></div>
+        <table class="gt">
+          <thead><tr><th>Loại định mức</th><th>Nội dung</th></tr></thead>
+          <tbody>
+            <tr><td>ĐM kinh tế-kỹ thuật</td><td>ĐM cơ sở (VL, năng suất LĐ, năng suất máy) + ĐM dự toán</td></tr>
+            <tr><td>ĐM dự toán</td><td>Hao phí VL-nhân công-máy để hoàn thành 1 đơn vị khối lượng công tác</td></tr>
+            <tr><td>ĐM chi phí</td><td>Tính theo % hoặc giá trị — cơ sở xác định chi phí gián tiếp, QLDA, tư vấn…</td></tr>
+          </tbody>
+        </table>
+        <div class="note">📌 K6: ĐM dự toán CT riêng áp dụng cho dự án quy mô lớn-KT phức tạp-công nghệ mới chưa phổ biến, hoặc VL/công nghệ thi công mới chưa có trong hệ thống ĐM.</div>
+        <div class="ri"><div class="ri-text"><strong>Đ.20 Quản lý, sử dụng định mức (5K):</strong> <u>Bộ XD</u> ban hành ĐM dùng chung cả nước; <u>Bộ chuyên ngành</u> ban hành ĐM chuyên ngành chưa có; <u>UBND tỉnh</u> ban hành ĐM địa phương chưa có. Rà soát-cập nhật thường xuyên theo định kỳ; Bộ XD đôn đốc chung.</div></div>
+        <div class="pg">
+          <div class="pi"><span class="pi-num">a</span><div class="pi-text">Lập TMĐT/dự toán: được áp dụng-vận dụng-điều chỉnh ĐM theo hệ thống ban hành hoặc theo công nghệ/biện pháp/điều kiện thi công dự kiến.</div></div>
+          <div class="pi"><span class="pi-num">b</span><div class="pi-text">Khi thi công: CĐT dự án ĐTC khảo sát-xác định ĐM cho công tác chưa có/chưa phù hợp, gửi Bộ XD & CQ ban hành ĐM.</div></div>
+          <div class="pi"><span class="pi-num">c</span><div class="pi-text">Công nghệ/VL mới: CĐT khảo sát-thu thập theo yêu cầu CQNN để cập nhật hệ thống ĐM.</div></div>
+          <div class="pi"><span class="pi-num">d</span><div class="pi-text">Dự án ĐTC quy mô lớn-công nghệ mới: được dùng ĐM nước ngoài (thuê tư vấn phân tích-đánh giá), báo cáo người QĐ đầu tư; khi thi công phải khảo sát kiểm chứng, gửi kết quả về Bộ XD/bộ chuyên ngành/UBND tỉnh.</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.21 Kinh phí rà soát-XD-điều chỉnh ĐM (2K):</strong> kinh phí rà soát-cập nhật của Bộ XD/bộ chuyên ngành/UBND tỉnh lấy từ ngân sách hằng năm; kinh phí XD/điều chỉnh ĐM theo yêu cầu dự án cụ thể (điểm b,c,d K5 Đ.20) tính vào chi phí ĐTXD của dự án.</div></div>
+      </div>
+
+      <div class="sh gold"><span class="sh-icon">💲</span><span class="sh-text">CHƯƠNG IV (Mục 2). GIÁ XÂY DỰNG & CHỈ SỐ GIÁ</span><span class="sh-art">Đ.22–24</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.22 Giá xây dựng (2K):</strong> gồm giá công tác XD, giá nhóm công tác XD, giá bộ phận/đơn vị kết cấu CT, suất chi phí, suất vốn đầu tư XD — xác định từ ĐM dự toán + giá 3 yếu tố chi phí trực tiếp (<strong>vật liệu · nhân công · ca máy thiết bị TC</strong>) hoặc từ báo giá/dữ liệu CT tương tự.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.23 Chỉ số giá XD (5K):</strong> đo mức biến động giá theo thời gian, làm cơ sở điều chỉnh TMĐT/dự toán/giá gói thầu/giá HĐ. Gồm chỉ số theo loại CT · theo cơ cấu chi phí (XD, thiết bị, khác) · theo yếu tố chi phí (VL, nhân công, máy) · chỉ số 1 số VL chủ yếu.</div></div>
+        <table class="gt r">
+          <thead><tr><th>Cấp công bố</th><th>Nội dung & tần suất</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Bộ Xây dựng</strong></td><td>Hướng dẫn phương pháp; công bố chỉ số giá XD <strong>quốc gia theo năm</strong></td></tr>
+            <tr><td><strong>Sở Xây dựng / UBND tỉnh</strong></td><td>Xác định & công bố chỉ số giá <strong>trên địa bàn</strong>, gửi Bộ XD theo dõi</td></tr>
+          </tbody>
+        </table>
+        <div class="ri"><div class="ri-text"><strong>Đ.24 Quản lý giá XD & chỉ số giá (6K):</strong> <u>Bộ XD</u> hướng dẫn PP xác định suất vốn đầu tư, giá bộ phận, chỉ số giá; khảo sát giá VL-nhân công-ca máy; công bố định kỳ cấp QG. <u>Bộ chuyên ngành/UBND tỉnh</u> công bố các giá chưa được Bộ XD công bố hoặc chưa phù hợp.</div></div>
+        <div class="stat-row">
+          <div class="sb gold"><div class="sb-num">Tháng/quý</div><div class="sb-unit"></div><div class="sb-desc">Công bố giá VL xây dựng</div></div>
+          <div class="sb gold"><div class="sb-num">Năm</div><div class="sb-unit"></div><div class="sb-desc">Giá nhân công, ca máy-thiết bị TC</div></div>
+          <div class="sb gold"><div class="sb-num">Quý</div><div class="sb-unit"></div><div class="sb-desc">Chỉ số giá XD địa phương</div></div>
+        </div>
+        <div class="note-r">⚠️ VL biến động bất thường → phải công bố giá & chỉ số giá <strong>hàng tháng</strong>.</div>
+        <div class="ri"><div class="ri-text"><strong>K5 Ban đơn giá XD công trình:</strong> dự án quan trọng QG, quy mô lớn-công nghệ mới, chưa có giá tham khảo → người QĐ đầu tư lập Ban đơn giá (gồm đại diện bộ/ngành/địa phương, CĐT, tư vấn, chuyên gia) xác định giá VL-cấu kiện-thiết bị đặc thù; chi phí hoạt động tính vào TMĐT.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🧑‍💼</span><span class="sh-text">CHƯƠNG V. CHI PHÍ QLDA & TƯ VẤN XÂY DỰNG</span><span class="sh-art">Đ.25–27</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.25 Chi phí QLDA (5K):</strong> chi phí <strong>tối đa</strong> để QL dự án từ chuẩn bị đến kết thúc XD; xác định bằng % hoặc lập dự toán; quản lý theo dự toán hàng năm; điều chỉnh khi đổi phạm vi/tiến độ/điều chỉnh dự án. Nội dung: lương-phụ cấp-thưởng-BHXH/YT/TN-KPCĐ cán bộ QLDA, ứng dụng KHCN, đào tạo, dịch vụ công cộng, hội nghị, công tác phí, mua sắm TS, dự phòng. HĐ EPC: nhà thầu làm 1 phần việc QLDA được hưởng phần chi phí tương ứng; tổng chi phí QLDA (CĐT+tư vấn+nhà thầu) <strong>không vượt</strong> mức đã duyệt.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.26 Chi phí tư vấn XD (5K):</strong> xác định bằng % hoặc lập dự toán theo phạm vi-khối lượng-KH thực hiện gói thầu. Nội dung: nhân công tư vấn (lương+BH+KPCĐ), ứng dụng KHCN/BIM, dịch vụ công cộng, quản lý tổ chức tư vấn, thuế TNDN tính trước, thuế GTGT, dự phòng. Là chi phí <strong>tối đa</strong>, chỉ điều chỉnh khi đổi phạm vi/điều kiện/tiến độ. CĐT/BQLDA đủ năng lực tự làm tư vấn → được cộng thêm vào chi phí QLDA.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.27 Chi phí thuê tư vấn nước ngoài (4K):</strong> xác định theo số lượng-trình độ chuyên gia, thời gian làm việc, mức lương dự kiến + chi phí cần thiết khác; theo dự toán hoặc dữ liệu CT tương tự tại VN, gồm: chi phí chuyên gia, quản lý, khác, thu nhập chịu thuế trước, dự phòng, thuế. CQ chuẩn bị dự án/CĐT thuê & tự thẩm định-phê duyệt dự toán; Bộ XD hướng dẫn chi tiết.</div></div>
+      </div>
+
+    </div>
+
+    <!-- ============ CỘT 4 — CHƯƠNG VI + VII + VIII ============ -->
+    <div class="col">
+
+      <div class="sh"><span class="sh-icon">🤝</span><span class="sh-text">CHƯƠNG VI. QUYỀN, NGHĨA VỤ, TRÁCH NHIỆM CÁC CHỦ THỂ</span><span class="sh-art">Đ.28–31</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.28 Người quyết định đầu tư (3K):</strong> thực hiện quyền-trách nhiệm theo Đ.39 Luật XD; quyết định thành lập Ban đơn giá cho dự án ĐTC quan trọng QG/quy mô lớn/công nghệ mới; tổ chức kiểm tra CĐT thực hiện QL chi phí (qua báo cáo hoặc theo KH tại CT).</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.29 Chủ đầu tư (12K) — trách nhiệm chính:</strong></div></div>
+        <div class="pg">
+          <div class="pi"><span class="pi-num">2</span><div class="pi-text">Tổ chức xác định-QL chi phí xuyên suốt; được điều chỉnh cơ cấu khoản mục (kể cả dự phòng) không đổi mục tiêu-quy mô-không vượt TMĐT mà không cần thủ tục điều chỉnh.</div></div>
+          <div class="pi"><span class="pi-num">3</span><div class="pi-text">Kiểm tra-rà soát-thẩm định khối lượng, giá XD trước khi trình thẩm định; tiếp thu-giải trình hoàn thiện.</div></div>
+          <div class="pi"><span class="pi-num">4</span><div class="pi-text">Được tham khảo-vận dụng-điều chỉnh công cụ giá-định mức-chỉ số giá & CSDL QG.</div></div>
+          <div class="pi"><span class="pi-num">6</span><div class="pi-text">Tổ chức thu thập-khảo sát-xác định ĐM dự toán CT (điểm b,c K5 Đ.20).</div></div>
+          <div class="pi"><span class="pi-num">7</span><div class="pi-text">QL chặt nguồn vốn, không vượt TMĐT (ĐTC) / mức vốn NN tại HĐ (PPP), trừ khi điều chỉnh chủ trương.</div></div>
+          <div class="pi"><span class="pi-num">12</span><div class="pi-text">Nộp phạt vi phạm HC từ nguồn chi phí QLDA (nếu bị xử phạt).</div></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.30 Nhà thầu tư vấn xác định/thẩm tra chi phí (5K):</strong> quyền-nghĩa vụ theo Đ.35-36 Luật XD; yêu cầu CĐT cung cấp thông tin; chịu trách nhiệm toàn diện nội dung-chất lượng-PP tính toán-tính chính xác báo giá/dữ liệu/ĐM sử dụng; được dùng CNTT/BIM; bồi thường thiệt hại nếu vi phạm.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.31 Nhà thầu thi công XD (6K):</strong> quyền-nghĩa vụ theo Đ.61 Luật XD; <strong>tự quyết định</strong> ĐM dự toán-giá XD khi lập giá dự thầu; được đề xuất-thỏa thuận ĐM/giá cho khối lượng phát sinh; phối hợp CĐT khảo sát xác định ĐM khi thi công; cung cấp dữ liệu theo yêu cầu CQNN; bồi thường thiệt hại nếu vi phạm.</div></div>
+      </div>
+
+      <div class="sh gold"><span class="sh-icon">🏛️</span><span class="sh-text">CHƯƠNG VII. QUẢN LÝ NHÀ NƯỚC VỀ CHI PHÍ ĐTXD</span><span class="sh-art">Đ.32–35</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.32 Bộ Xây dựng (5K):</strong> chịu trách nhiệm trước CP thống nhất QLNN; hướng dẫn nội dung-PP xác định & QL chi phí (sơ bộ TMĐT, TMĐT, dự toán, ĐM-giá-chỉ số giá, chi phí QLDA-tư vấn-khác); <strong>ban hành ĐM</strong>, công bố suất vốn ĐT/suất chi phí/giá bộ phận/chỉ số giá QG, hướng dẫn xác định khối lượng CT; rà soát-cập nhật CSDL QG; kiểm tra theo KH việc thực hiện của bộ chuyên ngành/UBND tỉnh & dự án quan trọng QG (vốn ĐTC); bố trí ngân sách hằng năm.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.33 Bộ Tài chính:</strong> quy định về thu-chi của CĐT/BQLDA có dự án dùng vốn NSNN.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.34 Bộ quản lý CT chuyên ngành (7K):</strong> XD-ban hành ĐM dự toán chuyên ngành chưa có, công bố suất vốn ĐT/giá bộ phận chuyên ngành; định kỳ rà soát, gửi Bộ XD theo dõi; cập nhật CSDL QG; <strong>Bộ Quốc phòng</strong> quy định PP xác định dự toán rà phá bom mìn; Bộ QP/Bộ CA tự ban hành ĐM-giá cho CT quốc phòng-an ninh; hướng dẫn-kiểm tra theo thẩm quyền; bố trí ngân sách.</div></div>
+        <div class="ri"><div class="ri-text"><strong>Đ.35 UBND cấp tỉnh (5K):</strong> hướng dẫn-kiểm tra QLNN chi phí theo thẩm quyền; XD-rà soát-ban hành ĐM dự toán địa phương chưa có (gửi Bộ XD/bộ chuyên ngành theo dõi); ban hành quy chế phối hợp & chế tài xử lý về khảo sát-công bố giá VL, kiểm tra kê khai-niêm yết giá; công bố suất vốn ĐT/giá bộ phận/giá VL-nhân công-ca máy/chỉ số giá địa phương; cập nhật CSDL QG; bố trí ngân sách hằng năm.</div></div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">📜</span><span class="sh-text">CHƯƠNG VIII. ĐIỀU KHOẢN THI HÀNH</span><span class="sh-art">Đ.36–38</span></div>
+      <div class="blk">
+        <div class="ri"><div class="ri-text"><strong>Đ.36 Chuyển tiếp (7K):</strong></div></div>
+        <div class="tr-list">
+          <div class="tr-item"><span class="tr-icon">1️⃣</span><span>Dự án đã duyệt trước 01/7/2026 → <strong>không phê duyệt lại</strong> TMĐT; các bước QL chi phí tiếp theo áp dụng NĐ mới.</span></div>
+          <div class="tr-item"><span class="tr-icon">2️⃣</span><span>Dự toán XD đã duyệt trước 01/7/2026 → không phê duyệt lại; bước tiếp theo áp dụng NĐ mới.</span></div>
+          <div class="tr-item"><span class="tr-icon">3️⃣</span><span>TMĐT đã trình thẩm định nhưng <strong>chưa có kết quả</strong> đến 01/7/2026 → CQ tiếp tục thẩm định theo nội dung NĐ mới.</span></div>
+          <div class="tr-item"><span class="tr-icon">4️⃣</span><span>TMĐT đã thẩm định, <strong>chưa phê duyệt</strong> dự án đến 01/7/2026 → CĐT cập nhật theo NĐ mới, trình phê duyệt (không thẩm định lại).</span></div>
+          <div class="tr-item"><span class="tr-icon">5️⃣</span><span>Dự toán đã trình thẩm định, chưa có kết quả → CQ <strong>dừng thẩm định</strong>, trả hồ sơ; CĐT tự thẩm định-phê duyệt theo NĐ mới.</span></div>
+          <div class="tr-item"><span class="tr-icon">6️⃣</span><span>Gói thầu/HĐ dự án PPP đã ký → thực hiện theo HĐ đã ký & pháp luật liên quan.</span></div>
+          <div class="tr-item"><span class="tr-icon">7️⃣</span><span>Hệ thống ĐM-giá-chỉ số giá đã ban hành trước 01/7/2026 → tiếp tục áp dụng đến khi được rà soát-cập nhật-ban hành mới.</span></div>
+        </div>
+        <div class="ri"><div class="ri-text"><strong>Đ.37 Tổ chức thực hiện (2K):</strong> Bộ trưởng, Thủ trưởng CQ ngang bộ, Chủ tịch UBND tỉnh, tổ chức CT-XH và cá nhân liên quan chịu trách nhiệm thi hành; Bộ Xây dựng chủ trì, phối hợp hướng dẫn thực hiện.</div></div>
+        <div class="stat-row">
+          <div class="sb gold"><div class="sb-num">01/7</div><div class="sb-unit">2026</div><div class="sb-desc">Ngày có hiệu lực thi hành</div></div>
+        </div>
+        <div class="note-r">⚠️ <strong>Đ.38 (3K):</strong> Thay thế NĐ 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng (hết hiệu lực từ ngày NĐ 206 có hiệu lực). Nội dung K2 Đ.1 (giá HĐ, thanh-quyết toán) thực hiện theo NĐ về hợp đồng XD, NĐ về quyết toán vốn đầu tư & pháp luật NSNN/đầu tư công/PPP liên quan.</div>
+      </div>
+
+      <div class="sh"><span class="sh-icon">🔗</span><span class="sh-text">Sơ đồ dòng chi phí qua các giai đoạn</span></div>
+      <div class="blk">
+        <div class="flow">
+          <div class="fs"><div class="fs-num">1</div><div class="fs-title">Sơ bộ TMĐT</div><div class="fs-desc">Đ.4 – chủ trương ĐT</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">2</div><div class="fs-title">TMĐT</div><div class="fs-desc">Đ.5-10 – BCNCKT/BCKTKT</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">3</div><div class="fs-title">Dự toán XD</div><div class="fs-desc">Đ.12-18 – thiết kế triển khai</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">4</div><div class="fs-title">Giá gói thầu</div><div class="fs-desc">Đ.13,15 – đấu thầu</div></div>
+          <div class="fa">›</div>
+          <div class="fs"><div class="fs-num">5</div><div class="fs-title">Giá hợp đồng</div><div class="fs-desc">Ngoài phạm vi NĐ này</div></div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span><strong>NĐ 206/2026/NĐ-CP</strong> — Quản lý chi phí đầu tư xây dựng</span>
+    <span>Infographic phổ biến nội bộ — không thay thế văn bản gốc</span>
+  </div>
+
+</div>
+
+<!-- ZOOM MODAL -->
+<div id="zx-backdrop"></div>
+<div id="zx-modal">
+  <div id="zx-titlebar"><span id="zx-title"></span><button id="zx-close">✕</button></div>
+  <div id="zx-scroll"><div id="zx-inner"></div></div>
+  <div id="zx-zoombar">
+    <button class="zxb" id="zx-minus">－ Thu nhỏ</button>
+    <span id="zx-scale">100%</span>
+    <button class="zxb" id="zx-plus">＋ Phóng to</button>
+    <button class="zxb" id="zx-reset">⟳ Reset</button>
+  </div>
+</div>
+<div id="zx-hint">🔍 Click vào bảng / khối nội dung bất kỳ để phóng to</div>
+
+<script>
+(function(){
+  var backdrop=document.getElementById('zx-backdrop'),modal=document.getElementById('zx-modal'),
+      titleEl=document.getElementById('zx-title'),inner=document.getElementById('zx-inner'),
+      closeBtn=document.getElementById('zx-close'),hint=document.getElementById('zx-hint'),
+      scaleEl=document.getElementById('zx-scale'),scale=1,touchMoved=false;
+
+  document.querySelectorAll('.col > *').forEach(function(el){
+    if(el.classList.contains('sh')) return;
+    el.classList.add('zoomable');
+  });
+
+  function openModal(el){
+    var title='',prev=el.previousElementSibling;
+    while(prev){ if(prev.classList.contains('sh')){ var t=prev.querySelector('.sh-text'); if(t) title=t.textContent.trim(); break; } prev=prev.previousElementSibling; }
+    titleEl.textContent=title||'Chi tiết nội dung';
+    inner.innerHTML='';
+    var clone=el.cloneNode(true);
+    clone.classList.remove('zoomable');
+    clone.querySelectorAll('.zoomable').forEach(function(c){ c.classList.remove('zoomable'); });
+    inner.appendChild(clone);
+    scale=1;
+    backdrop.style.display='block'; modal.style.display='flex'; document.body.style.overflow='hidden';
+    requestAnimationFrame(function(){
+      if(window.innerWidth>768){ modal.style.width=Math.min(inner.scrollWidth+56,window.innerWidth*0.96)+'px'; }
+      else { modal.style.width=''; }
+      applyScale();
+    });
+  }
+
+  function closeModal(){ backdrop.style.display='none'; modal.style.display='none'; document.body.style.overflow=''; }
+
+  function applyScale(){
+    scaleEl.textContent=Math.round(scale*100)+'%';
+    inner.style.transform='scale('+scale+')'; inner.style.transformOrigin='top left';
+    if(inner.firstChild){ inner.style.width=(inner.firstChild.scrollWidth*scale)+'px'; inner.style.height=(inner.firstChild.scrollHeight*scale)+'px'; }
+  }
+
+  document.getElementById('zx-plus').addEventListener('click',function(e){ e.stopPropagation(); scale=Math.min(4,+(scale+0.25).toFixed(2)); applyScale(); });
+  document.getElementById('zx-minus').addEventListener('click',function(e){ e.stopPropagation(); scale=Math.max(0.4,+(scale-0.25).toFixed(2)); applyScale(); });
+  document.getElementById('zx-reset').addEventListener('click',function(e){ e.stopPropagation(); scale=1; applyScale(); });
+
+  function findZoomable(t){ while(t&&t!==document.body){ if(t.classList&&t.classList.contains('zoomable')) return t; t=t.parentElement; } return null; }
+
+  document.addEventListener('click',function(e){
+    if(modal.style.display==='flex'){ if(!modal.contains(e.target)) closeModal(); return; }
+    var el=findZoomable(e.target); if(el){ e.preventDefault(); e.stopPropagation(); openModal(el); }
+  });
+
+  document.addEventListener('touchstart',function(){ touchMoved=false; },{passive:true});
+  document.addEventListener('touchmove',function(){ touchMoved=true; },{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(touchMoved) return;
+    if(modal.style.display==='flex'){ if(!modal.contains(e.target)) closeModal(); return; }
+    var el=findZoomable(e.target); if(el){ e.preventDefault(); openModal(el); }
+  },{passive:false});
+
+  closeBtn.addEventListener('click',function(e){ e.stopPropagation(); closeModal(); });
+  closeBtn.addEventListener('touchend',function(e){ e.stopPropagation(); closeModal(); },{passive:true});
+  backdrop.addEventListener('click',closeModal);
+  backdrop.addEventListener('touchend',function(e){ if(!touchMoved) closeModal(); },{passive:true});
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+
+  hint.classList.remove('hidden');
+  setTimeout(function(){ hint.classList.add('hidden'); },5000);
+})();
+</script>
+</body>
+</html>
